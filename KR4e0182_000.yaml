@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0182/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部六
+  hash: sha256:859be96469d41da55102a3ac10450a959c78b164b3aa3213a08844c2a3407181
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0182_WYG_000-1a, image: WYG1273/WYG1273-0439a.png}
+body:
+  text: 天馬山房遺稿别集類五明提要臣等謹案天馬山房遺稿八卷明朱浙撰浙字必東號損庵莆田人嘉靖癸未進士授湖廣道監察御史㑹興國太后誕節詔命婦朝賀而慈夀太后誕節轉不令命婦朝賀浙上疏爭之廷杖斥歸終于家事迹具明史本傳其詩文不事鉛華獨抒懷抱朱彛尊靜志居詩話亦稱其詩無俗韻誦之想見其人蓋澤畔行吟沉淪沒世而未嘗有一窮鬱怨尤之語是謂難也至家居三十餘年於民生國計切切不忘集中所載南洋水利之議山冦海寇之防皆指陳利病斟酌時宜委曲以告當事不以罷黜而膜視抑又難矣其爭誕節朝賀疏史僅刪存大略集中尚載其完本用以壓卷蓋自議禮諸臣獲罪後舉朝皆附新局浙與馬明衡獨惓惓故君尤其一生大節故編録遺文者别為一卷辨于集首云乾隆四十五年五月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:caed98c65ca81f8a152b6f98092f606614107edd9a5a314b3c13f9cf1d8b9f92
+metadata:
+  title: 天馬山房遺稿
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:24:30.069957'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4e0182/KR4e0182_000.txt
+hash: sha256:602b77f5a595b0338c12d17d4442b1bb780a3fc2f3bff747ec5ba05d36413c9d
